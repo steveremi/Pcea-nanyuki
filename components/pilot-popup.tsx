@@ -55,8 +55,9 @@ export function PilotPopup() {
         </div>
         <div className="p-5">
           <p className="text-sm text-navy-700 leading-relaxed">
-            <strong>Haven</strong> is our church&apos;s own app and system, coming
-            to the Google Play Store. We are inviting young people to support the
+            <strong>Haven</strong> is PCEA&apos;s national platform, an app and
+            system for congregations across the country, coming to the Google
+            Play Store. We are inviting young people to support the
             pilot: try it first and tell us what to improve. Leave your name and
             WhatsApp number and we will reach out when the pilot starts.
           </p>

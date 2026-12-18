@@ -68,7 +68,7 @@ export default function PilotPage() {
               <span>
                 <span className="block text-lg font-bold text-navy-900">Help test the Haven app</span>
                 <span className="mt-1 block text-sm text-navy-600">
-                  Support the pilot of our church app, coming to the Play Store
+                  Support the pilot of PCEA&apos;s national app, coming to the Play Store
                 </span>
               </span>
               <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
@@ -81,12 +81,13 @@ export default function PilotPage() {
           <section id="pilot" className="scroll-mt-20 space-y-4">
             <div className="rail-bar rounded-2xl text-white p-6 sm:p-8 relative overflow-hidden">
               <div aria-hidden className="absolute -top-20 -right-20 size-72 rounded-full bg-gold-500/20 blur-3xl" />
-              <div className="relative text-[11px] uppercase tracking-[0.16em] text-gold-400 font-semibold">New church app</div>
+              <div className="relative text-[11px] uppercase tracking-[0.16em] text-gold-400 font-semibold">PCEA national platform</div>
               <h2 className="relative mt-1 text-2xl sm:text-3xl font-bold tracking-tight">Meet Haven</h2>
               <p className="relative mt-3 text-white/80 leading-relaxed">
-                Haven is our church&apos;s own app and system, built for PCEA:
-                one place to follow church news, stay close to your groups, and
-                keep up with services and sermons. Haven is coming to the Google
+                Haven is a national platform for PCEA, an app and system for
+                congregations across the country: one place to follow church
+                news, stay close to your groups, and keep up with services and
+                sermons. Haven is coming to the Google
                 Play Store. Before it opens to everyone, we are inviting young
                 people to support the pilot: try it first and tell us what to
                 improve.
