@@ -74,6 +74,11 @@ export type SurveyResponse = {
   attends_fellowship: boolean | null;
   district_hindrance: string | null;
   would_like_to_join: boolean | null;
+  church_understands_youth: "yes" | "somewhat" | "no" | null;
+  wants_counselling_dept: "yes" | "no" | "not_sure" | null;
+  why_youth_leaving: string | null;
+  tech_in_worship: string | null;
+  youth_service_ideas: string | null;
   other_suggestions: string | null;
   created_at: string;
 };

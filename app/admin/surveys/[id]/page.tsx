@@ -129,6 +129,15 @@ export default async function SurveyDetailPage({
           )}
 
           <hr className="border-cream-200" />
+          <div className="grid sm:grid-cols-2 gap-4">
+            <KV label="Church supports & understands youth" value={fmtChoice(s.church_understands_youth)} />
+            <KV label="Wants counselling department" value={fmtChoice(s.wants_counselling_dept)} />
+          </div>
+          <Block label="Why young people are leaving" content={s.why_youth_leaving} />
+          <Block label="Technology in worship" content={s.tech_in_worship} />
+          <Block label="Making youth service better" content={s.youth_service_ideas} />
+
+          <hr className="border-cream-200" />
           <Block
             label="Other suggestions"
             content={s.other_suggestions}
@@ -168,4 +177,9 @@ function KV({ label, value }: { label: string; value: string }) {
       <div className="font-medium text-navy-900 mt-1">{value}</div>
     </div>
   );
+}
+
+function fmtChoice(v: string | null) {
+  if (!v) return "—";
+  return v === "not_sure" ? "Not sure" : v.charAt(0).toUpperCase() + v.slice(1);
 }

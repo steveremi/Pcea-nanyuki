@@ -38,6 +38,11 @@ export async function GET() {
     { key: "attends_fellowship", label: "Attends fellowship" },
     { key: "district_hindrance", label: "District hindrance" },
     { key: "would_like_to_join", label: "Would like to join" },
+    { key: "church_understands_youth", label: "Church supports & understands youth" },
+    { key: "wants_counselling_dept", label: "Wants counselling department" },
+    { key: "why_youth_leaving", label: "Why youth are leaving" },
+    { key: "tech_in_worship", label: "Technology in worship" },
+    { key: "youth_service_ideas", label: "Better youth service" },
     { key: "other_suggestions", label: "Other suggestions" },
     { key: "created_at", label: "Submitted at" },
   ]);

@@ -57,6 +57,12 @@ export const surveySchema = z
     district_hindrance: z.string().trim().max(2000).optional().or(z.literal("")),
     would_like_to_join: z.boolean().optional(),
 
+    church_understands_youth: z.enum(["yes", "somewhat", "no"]).optional(),
+    wants_counselling_dept: z.enum(["yes", "no", "not_sure"]).optional(),
+    why_youth_leaving: z.string().trim().max(2000).optional().or(z.literal("")),
+    tech_in_worship: z.string().trim().max(2000).optional().or(z.literal("")),
+    youth_service_ideas: z.string().trim().max(2000).optional().or(z.literal("")),
+
     other_suggestions: z.string().trim().max(2000).optional().or(z.literal("")),
   })
   .refine(

@@ -52,6 +52,11 @@ export function SurveyForm({ ageGroups }: { ageGroups: LookupItem[] }) {
       attends_fellowship: undefined,
       district_hindrance: "",
       would_like_to_join: undefined,
+      church_understands_youth: undefined,
+      wants_counselling_dept: undefined,
+      why_youth_leaving: "",
+      tech_in_worship: "",
+      youth_service_ideas: "",
       other_suggestions: "",
     },
   });
@@ -81,6 +86,11 @@ export function SurveyForm({ ageGroups }: { ageGroups: LookupItem[] }) {
       attends_fellowship: isYouth ? values.attends_fellowship ?? null : null,
       district_hindrance: isYouth ? values.district_hindrance || null : null,
       would_like_to_join: isYouth ? values.would_like_to_join ?? null : null,
+      church_understands_youth: values.church_understands_youth ?? null,
+      wants_counselling_dept: values.wants_counselling_dept ?? null,
+      why_youth_leaving: values.why_youth_leaving || null,
+      tech_in_worship: values.tech_in_worship || null,
+      youth_service_ideas: values.youth_service_ideas || null,
       other_suggestions: values.other_suggestions || null,
     };
 
@@ -409,9 +419,79 @@ export function SurveyForm({ ageGroups }: { ageGroups: LookupItem[] }) {
         </Section>
       )}
 
-      {/* ---- SECTION D: Everyone ---- */}
+      {/* ---- Church and young people: everyone ---- */}
       <Section
         index={isYouth ? "04" : "03"}
+        title="Your views on the church"
+        subtitle="Help us understand how to serve young people better."
+      >
+        <Field>
+          <Label>
+            Do you feel the church supports and understands young people the right way?
+          </Label>
+          <Controller
+            control={control}
+            name="church_understands_youth"
+            render={({ field }) => (
+              <RadioGroup
+                name="church_understands_youth"
+                value={field.value}
+                onChange={(v) => field.onChange(v)}
+                columns={3}
+                options={[
+                  { value: "yes", label: "Yes" },
+                  { value: "somewhat", label: "Somewhat" },
+                  { value: "no", label: "No" },
+                ]}
+              />
+            )}
+          />
+        </Field>
+        <Field>
+          <Label>
+            Do you feel the church should have a professional counselling department?
+          </Label>
+          <Controller
+            control={control}
+            name="wants_counselling_dept"
+            render={({ field }) => (
+              <RadioGroup
+                name="wants_counselling_dept"
+                value={field.value}
+                onChange={(v) => field.onChange(v)}
+                columns={3}
+                options={[
+                  { value: "yes", label: "Yes" },
+                  { value: "no", label: "No" },
+                  { value: "not_sure", label: "Not sure" },
+                ]}
+              />
+            )}
+          />
+        </Field>
+        <Field>
+          <Label htmlFor="why_youth_leaving">
+            Why do you think young people are leaving church, fellowships and religion?
+          </Label>
+          <Textarea id="why_youth_leaving" placeholder="Share honestly…" {...register("why_youth_leaving")} />
+        </Field>
+        <Field>
+          <Label htmlFor="tech_in_worship">
+            How can we incorporate technology in our worship?
+          </Label>
+          <Textarea id="tech_in_worship" placeholder="Screens, live streaming, apps, sound…" {...register("tech_in_worship")} />
+        </Field>
+        <Field>
+          <Label htmlFor="youth_service_ideas">
+            How can we make our youth service better and more vibrant?
+          </Label>
+          <Textarea id="youth_service_ideas" placeholder="Your ideas…" {...register("youth_service_ideas")} />
+        </Field>
+      </Section>
+
+      {/* ---- SECTION D: Everyone ---- */}
+      <Section
+        index={isYouth ? "05" : "04"}
         title="Anything else?"
         subtitle="Open mic — for everyone."
       >
