@@ -19,7 +19,7 @@ export default async function RegisterPage() {
   return (
     <>
       <SiteHeader />
-      <main className="min-h-dvh bg-cream-100">
+      <main className="min-h-dvh page-glow">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 py-10 sm:py-14">
           <div className="mb-6 sm:mb-8 text-center">
             <h1 className="font-display text-3xl sm:text-4xl font-semibold text-navy-900">
