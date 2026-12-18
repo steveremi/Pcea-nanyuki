@@ -275,7 +275,7 @@ export function RegistrationForm({ lookups, settings }: Props) {
       <button
         type="submit"
         disabled={busy}
-        className="w-full inline-flex items-center justify-center gap-2 h-11 rounded-lg bg-primary text-white text-sm font-semibold shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_10px_26px_-12px_rgba(48,32,144,0.55)] hover:bg-primary-hover transition disabled:opacity-60"
+        className="w-full sm:w-auto sm:px-8 inline-flex items-center justify-center gap-2 h-11 rounded-lg bg-primary text-white text-sm font-semibold shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_10px_26px_-12px_rgba(48,32,144,0.55)] hover:bg-primary-hover transition disabled:opacity-60"
       >
         {busy ? (
           <>
