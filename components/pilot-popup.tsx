@@ -54,8 +54,8 @@ export function PilotPopup() {
         </div>
         <div className="p-5">
           <p className="text-sm text-navy-700 leading-relaxed">
-            Haven is a new national platform, made in Kenya, for staying close to
-            the people and communities that matter to you. It&apos;s on the Google
+            Haven is a new national platform, made in Kenya, to help you stay connected to Christ and to the people you love,
+                wherever you go. It&apos;s on the Google
             Play Store in private testing, and we&apos;re inviting a
             few of us to try it first. Leave your name and WhatsApp number and
             we&apos;ll send you a private invite.
