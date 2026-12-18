@@ -26,7 +26,7 @@ export function PilotForm() {
     const whatsapp = phone.replace(/\s+/g, "");
     if (fullName.length < 2) return setError("Please enter your name.");
     if (!PHONE.test(whatsapp)) return setError("Enter a valid WhatsApp number, e.g. 0712345678.");
-    if (!consent) return setError("Please tick the box so we may message you on WhatsApp.");
+    if (!consent) return setError("Please tick the box so we can reach you on WhatsApp.");
 
     setBusy(true);
     const { error: dbError } = await supabase
@@ -39,7 +39,7 @@ export function PilotForm() {
       return;
     }
     try { localStorage.setItem("haven-pilot-popup-v1", "joined"); } catch {}
-    toast.success("Thank you! You are on the Haven pilot list. Next: the anonymous survey.");
+    toast.success("Asante! We'll be in touch on WhatsApp. Now the survey, it's anonymous.");
     router.push("/survey");
   }
 
@@ -58,7 +58,7 @@ export function PilotForm() {
 
       <label className="flex items-start gap-3 rounded-lg border border-primary/15 bg-navy-50/40 p-3 text-sm text-navy-700 cursor-pointer">
         <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-0.5 size-4 accent-[#302090]" />
-        <span>I would like to help test Haven, and I agree that the youth fellowship may contact me on WhatsApp about the pilot.</span>
+        <span>Yes, I&apos;d like to try Haven, and you can contact me on WhatsApp about it.</span>
       </label>
 
       {error && <p className="text-sm text-terracotta-500">{error}</p>}
@@ -68,7 +68,7 @@ export function PilotForm() {
         disabled={busy}
         className="w-full sm:w-auto inline-flex items-center justify-center gap-2 h-11 px-6 rounded-lg bg-primary text-white text-sm font-semibold shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_10px_26px_-12px_rgba(48,32,144,0.55)] hover:bg-primary-hover transition disabled:opacity-60"
       >
-        {busy ? <><Loader2 className="size-4 animate-spin" /> Saving…</> : "Join the Haven pilot"}
+        {busy ? <><Loader2 className="size-4 animate-spin" /> Saving…</> : "Sign me up"}
       </button>
     </form>
   );

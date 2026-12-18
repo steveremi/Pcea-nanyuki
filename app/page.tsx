@@ -34,9 +34,8 @@ export default async function HomePage() {
                 Youth Fellowship
               </h1>
               <p className="mt-5 text-base sm:text-lg text-navy-600 max-w-xl leading-relaxed">
-                A community of young people growing in faith, serving in
-                ministry, and walking together. Take our short survey and help
-                shape our programmes.
+                The youth of PCEA Nanyuki Town Church. Take our short survey and
+                help us plan what we do next.
               </p>
 
               <div className="mt-8 flex flex-col sm:flex-row gap-3">

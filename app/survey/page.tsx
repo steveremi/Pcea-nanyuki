@@ -46,7 +46,7 @@ export default async function SurveyPage() {
               Share your feedback
             </h2>
             <p className="text-sm text-navy-600 mt-1">
-              This survey is anonymous: we do not ask your name or phone number, and your answers are not linked to the Haven pilot sign-up. Please be candid.
+              This survey is anonymous. We don&apos;t ask for your name or number, and your answers are never linked to the Haven sign-up. Please be honest.
             </p>
           </CardHeader>
           <CardBody>

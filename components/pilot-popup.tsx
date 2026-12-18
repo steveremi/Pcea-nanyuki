@@ -48,32 +48,29 @@ export function PilotPopup() {
               <Image src="/pcea-youth-crest.png" alt="" width={40} height={40} className="size-10 object-contain" />
             </span>
             <div>
-              <div className="text-[10px] uppercase tracking-[0.16em] text-gold-400 font-semibold">Be part of something new</div>
-              <h2 id="pilot-popup-title" className="text-xl font-bold leading-tight">Help us pilot Haven</h2>
+              <h2 id="pilot-popup-title" className="text-xl font-bold leading-tight">Want to try Haven early?</h2>
             </div>
           </div>
         </div>
         <div className="p-5">
           <p className="text-sm text-navy-700 leading-relaxed">
-            <strong>Haven</strong> is PCEA&apos;s national platform, an app and
-            system for congregations across the country, coming to the Google
-            Play Store. We are inviting young people to support the
-            pilot: try it first and tell us what to improve. Leave your name and
-            WhatsApp number and we will reach out when the pilot starts.
+            We&apos;re testing Haven, PCEA&apos;s new app for churches across the
+            country, before it goes on the Play Store. If you&apos;d like to be one
+            of the first to use it, leave your name and WhatsApp number.
           </p>
           <p className="mt-2 text-xs text-navy-500">
-            Separate from the survey: the survey stays anonymous.
+            The youth survey is separate and stays anonymous.
           </p>
           <div className="mt-5 flex flex-col-reverse sm:flex-row gap-2 sm:justify-end">
             <button onClick={close} className="h-10 px-4 rounded-lg text-sm font-semibold text-navy-700 hover:bg-navy-50">
-              Not now
+              Maybe later
             </button>
             <Link
               href="/pilot#pilot"
               onClick={close}
               className="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-lg bg-primary text-white text-sm font-semibold hover:bg-primary-hover"
             >
-              <Smartphone className="size-4" /> Join the pilot
+              <Smartphone className="size-4" /> Count me in
             </Link>
           </div>
         </div>
