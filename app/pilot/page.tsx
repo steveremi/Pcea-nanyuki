@@ -61,11 +61,11 @@ export default function PilotPage() {
               <div aria-hidden className="absolute -top-20 -right-20 size-72 rounded-full bg-gold-500/20 blur-3xl" />
               <h2 className="relative text-2xl sm:text-3xl font-bold tracking-tight">Meet Haven</h2>
               <p className="relative mt-3 text-white/85 leading-relaxed">
-                Haven is a national platform for churches and their members
-                across Kenya. It is already on the Google Play Store in private
-                testing, and before it opens to everyone we want some of us in the
-                youth fellowship to use it and say honestly what works and what
-                doesn&apos;t.
+                Haven is a new national platform, made in Kenya, for staying close
+                to the people and communities that matter to you. It&apos;s already
+                on the Google Play Store in private testing, and before it opens to
+                everyone we&apos;d love some of you to use it first and tell us
+                honestly what you think.
               </p>
             </div>
 

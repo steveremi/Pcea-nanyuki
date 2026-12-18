@@ -35,8 +35,9 @@ export default function SurveyThanksPage() {
               <div className="min-w-0">
                 <h2 className="text-lg sm:text-xl font-bold leading-tight">One more thing: help us test Haven</h2>
                 <p className="mt-2 text-sm text-white/80 leading-relaxed">
-                  Haven is a national platform for churches across Kenya, now in
-                  private testing on the Google Play Store. If you&apos;d like to
+                  Haven is a new national platform, made in Kenya, for staying
+                  close to the people and communities that matter to you. It&apos;s
+                  now in private testing on the Google Play Store. If you&apos;d like to
                   support its development, join the pilot and we&apos;ll send you a
                   private invite on WhatsApp.
                 </p>
