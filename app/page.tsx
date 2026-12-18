@@ -34,7 +34,7 @@ export default function HomePage() {
               <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4">
                 <Link
                   href="/register"
-                  className="group inline-flex items-center justify-center gap-2 rounded-full bg-navy-900 text-cream-50 px-6 sm:px-7 h-13 sm:h-14 text-sm sm:text-base font-semibold shadow-[0_2px_0_var(--color-navy-950),0_12px_32px_-12px_rgba(15,42,71,0.4)] hover:bg-navy-800 transition"
+                  className="group inline-flex items-center justify-center gap-2 rounded-lg bg-primary text-white px-6 sm:px-7 h-12 sm:h-13 text-sm sm:text-base font-semibold shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_10px_26px_-12px_rgba(48,32,144,0.55)] hover:bg-primary-hover transition"
                 >
                   <UserPlus className="size-5" />
                   Register
@@ -42,7 +42,7 @@ export default function HomePage() {
                 </Link>
                 <Link
                   href="/survey"
-                  className="group inline-flex items-center justify-center gap-2 rounded-full bg-gold-500 text-navy-900 px-6 sm:px-7 h-13 sm:h-14 text-sm sm:text-base font-semibold shadow-[0_2px_0_var(--color-gold-700),0_12px_32px_-12px_rgba(168,134,57,0.45)] hover:bg-gold-600 hover:text-cream-50 transition"
+                  className="group inline-flex items-center justify-center gap-2 rounded-lg bg-gold-500 text-navy-950 px-6 sm:px-7 h-12 sm:h-13 text-sm sm:text-base font-semibold shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_10px_26px_-12px_rgba(154,124,0,0.5)] hover:bg-gold-400 transition"
                 >
                   <ClipboardList className="size-5" />
                   Take the survey
