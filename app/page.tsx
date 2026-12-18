@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -30,11 +31,7 @@ export default async function HomePage() {
         <section className="relative">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 pt-10 sm:pt-16 pb-12 sm:pb-20 grid lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-14 items-center">
             <div className="rise">
-              <div className="inline-flex items-center gap-2 rounded-md border border-primary/15 bg-white/70 px-3 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-navy-700">
-                <span className="size-1.5 rounded-full bg-gold-500" />
-                PCEA Nanyuki Town Church
-              </div>
-              <h1 className="mt-5 font-display text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.06] tracking-tight text-navy-900">
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.06] tracking-tight text-navy-900">
                 Youth Fellowship
               </h1>
               <p className="mt-5 text-base sm:text-lg text-navy-600 max-w-xl leading-relaxed">
@@ -129,9 +126,9 @@ function HeroVisual() {
       <div className="absolute -inset-3 rounded-[1.4rem] bg-gradient-to-br from-gold-300/50 via-transparent to-primary/25 blur-xl" aria-hidden />
       <div className="relative overflow-hidden rounded-2xl border border-white/60 shadow-[0_30px_60px_-30px_rgba(15,35,64,0.55)] aspect-[4/3]">
         <YouthIllustration className="absolute inset-0 size-full" />
-        <div className="absolute left-4 top-4 rounded-md bg-[#050D18]/60 backdrop-blur px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] text-gold-400 font-semibold">
-          Youth Fellowship
-        </div>
+      </div>
+      <div className="absolute -bottom-8 -right-4 sm:-right-8 grid place-items-center size-28 sm:size-36 rounded-full bg-white shadow-[0_18px_40px_-16px_rgba(15,35,64,0.55)] ring-4 ring-gold-500/70">
+        <Image src="/pcea-youth-crest.png" alt="PCEA Youth Fellowship" width={120} height={120} className="size-20 sm:size-28 object-contain" priority />
       </div>
     </div>
   );

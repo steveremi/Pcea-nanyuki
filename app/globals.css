@@ -45,8 +45,8 @@
 
   --radius-lg: 0.625rem;
 
-  /* Fonts: PCEA system uses Geist for the interface, Source Serif 4 for the church voice */
-  --font-display: "Source Serif 4", ui-serif, Georgia, serif;
+  /* Fonts: PCEA system font (Geist) throughout */
+  --font-display: "Geist", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
@@ -63,8 +63,7 @@
   }
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
-    font-feature-settings: "ss01", "ss02";
-    letter-spacing: -0.01em;
+    letter-spacing: -0.02em;
   }
   ::selection {
     background-color: var(--color-gold-200);
