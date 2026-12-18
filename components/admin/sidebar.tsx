@@ -11,6 +11,7 @@ import {
   Shield,
   Settings as SettingsIcon,
   Banknote,
+  Smartphone,
   LogOut,
   ChevronDown,
   MoreHorizontal,
@@ -29,6 +30,7 @@ type NavItem = {
 
 const NAV_BASE: NavItem[] = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard, exact: true },
+  { href: "/admin/pilot", label: "Haven pilot", icon: Smartphone },
   { href: "/admin/registrations", label: "Registrations", icon: Users },
   { href: "/admin/surveys", label: "Surveys", icon: ClipboardList },
   { href: "/admin/payments", label: "Payments", icon: Banknote },
@@ -294,6 +296,7 @@ function pageTitle(pathname: string): string {
   if (pathname === "/admin") return "Dashboard";
   if (pathname.startsWith("/admin/registrations")) return "Registrations";
   if (pathname.startsWith("/admin/surveys")) return "Surveys";
+  if (pathname.startsWith("/admin/pilot")) return "Haven pilot";
   if (pathname.startsWith("/admin/payments")) return "Payments";
   if (pathname.startsWith("/admin/team")) return "Officers";
   if (pathname.startsWith("/admin/settings")) return "Settings";

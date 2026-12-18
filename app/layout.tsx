@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Toaster } from "sonner";
 import "./globals.css";
+import { PilotPopup } from "@/components/pilot-popup";
 
 export const metadata: Metadata = {
   title: "PCEA Nanyuki Town Church Youth Fellowship",
@@ -31,6 +32,7 @@ export default function RootLayout({
       </head>
       <body>
         {children}
+        <PilotPopup />
         <Toaster
           position="top-center"
           toastOptions={{
