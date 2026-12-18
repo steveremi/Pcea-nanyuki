@@ -39,8 +39,14 @@ export function PilotForm() {
       return;
     }
     try { localStorage.setItem("haven-pilot-popup-v1", "joined"); } catch {}
-    toast.success("Asante! We'll be in touch on WhatsApp. Now the survey, it's anonymous.");
-    router.push("/survey");
+    const afterSurvey = typeof window !== "undefined" && new URLSearchParams(window.location.search).get("after") === "survey";
+    if (afterSurvey) {
+      toast.success("Asante! We'll send you a private invite on WhatsApp.");
+      router.push("/");
+    } else {
+      toast.success("Asante! We'll be in touch on WhatsApp. Now the survey, it's anonymous.");
+      router.push("/survey");
+    }
   }
 
   return (
