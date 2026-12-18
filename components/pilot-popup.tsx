@@ -54,12 +54,13 @@ export function PilotPopup() {
         </div>
         <div className="p-5">
           <p className="text-sm text-navy-700 leading-relaxed">
-            We&apos;re testing Haven, PCEA&apos;s new app for churches across the
-            country, before it goes on the Play Store. If you&apos;d like to be one
-            of the first to use it, leave your name and WhatsApp number.
+            Haven is a national platform for churches across Kenya. It&apos;s on
+            the Google Play Store in private testing, and we&apos;re inviting a
+            few of us to try it first. Leave your name and WhatsApp number and
+            we&apos;ll send you a private invite.
           </p>
           <p className="mt-2 text-xs text-navy-500">
-            The youth survey is separate and stays anonymous.
+            We only use your number for the invite. The survey is separate and stays anonymous.
           </p>
           <div className="mt-5 flex flex-col-reverse sm:flex-row gap-2 sm:justify-end">
             <button onClick={close} className="h-10 px-4 rounded-lg text-sm font-semibold text-navy-700 hover:bg-navy-50">

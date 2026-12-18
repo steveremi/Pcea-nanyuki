@@ -48,7 +48,7 @@ export default function PilotPage() {
               </span>
               <span>
                 <span className="block text-lg font-bold text-navy-900">Try the Haven app early</span>
-                <span className="mt-1 block text-sm text-navy-600">Help us test PCEA&apos;s new app before it launches</span>
+                <span className="mt-1 block text-sm text-navy-600">Be one of the first to use it</span>
               </span>
               <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
                 Tell me more <ArrowRight className="size-4 group-hover:translate-x-1 transition" />
@@ -61,10 +61,11 @@ export default function PilotPage() {
               <div aria-hidden className="absolute -top-20 -right-20 size-72 rounded-full bg-gold-500/20 blur-3xl" />
               <h2 className="relative text-2xl sm:text-3xl font-bold tracking-tight">Meet Haven</h2>
               <p className="relative mt-3 text-white/85 leading-relaxed">
-                Haven is a new PCEA app being built for churches all over the
-                country. Before it goes on the Google Play Store, we want some of
-                us in the youth fellowship to use it first and tell the team
-                honestly what works and what doesn&apos;t.
+                Haven is a national platform for churches and their members
+                across Kenya. It is already on the Google Play Store in private
+                testing, and before it opens to everyone we want some of us in the
+                youth fellowship to use it and say honestly what works and what
+                doesn&apos;t.
               </p>
             </div>
 
@@ -76,13 +77,15 @@ export default function PilotPage() {
                 <h3 className="text-lg sm:text-xl font-bold text-navy-900">Count me in</h3>
               </div>
               <p className="mt-2 text-sm text-navy-600">
-                Write your name and WhatsApp number. We&apos;ll get in touch when
-                it&apos;s ready for you to try.
+                Write your name and WhatsApp number. We&apos;ll message you with
+                a private invite to install Haven from the Play Store.
               </p>
               <p className="mt-3 flex items-start gap-2 rounded-lg bg-primary/5 border border-primary/10 p-3 text-xs sm:text-sm text-navy-700">
                 <ShieldCheck className="size-4 text-primary shrink-0 mt-0.5" />
-                This is not part of the survey. The survey is anonymous, and we
-                never match it to your name or number.
+                Your number is only used to invite you to the Haven pilot. We
+                won&apos;t share it or add you to any group without asking, and you
+                can ask to be removed at any time. This is separate from the
+                survey, which stays anonymous.
               </p>
               <div className="mt-5">
                 <PilotForm />
