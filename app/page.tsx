@@ -51,7 +51,7 @@ export default async function HomePage() {
               </div>
 
               <ul className="mt-8 grid sm:grid-cols-3 gap-3 text-sm text-navy-700">
-                <Fact icon={<CheckCircle2 className="size-4 text-primary" />} text="Takes about 2 minutes" />
+                <Fact icon={<CheckCircle2 className="size-4 text-primary" />} text="About 5 minutes" />
                 <Fact icon={<ShieldCheck className="size-4 text-primary" />} text="Survey is anonymous" />
                 <Fact icon={<MapPin className="size-4 text-primary" />} text={districts.length ? `${districts.length} districts` : "All districts"} />
               </ul>
