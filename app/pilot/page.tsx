@@ -61,8 +61,9 @@ export default function PilotPage() {
               <div aria-hidden className="absolute -top-20 -right-20 size-72 rounded-full bg-gold-500/20 blur-3xl" />
               <h2 className="relative text-2xl sm:text-3xl font-bold tracking-tight">Meet Haven</h2>
               <p className="relative mt-3 text-white/85 leading-relaxed">
-                Haven is a new national platform, made in Kenya, to help you stay connected to Christ and to the people you love,
-                wherever you go. It&apos;s already
+                Haven is a new national platform, made in Kenya, to keep you connected to Christ, your church family and the
+                people you love, with daily inspiration and good vibes wherever
+                you go. It&apos;s already
                 on the Google Play Store in private testing, and before it opens to
                 everyone we&apos;d love some of you to use it first and tell us
                 honestly what you think.
