@@ -68,7 +68,7 @@ export default function PilotPage() {
               <span>
                 <span className="block text-lg font-bold text-navy-900">Help test the Haven app</span>
                 <span className="mt-1 block text-sm text-navy-600">
-                  Leave your name and WhatsApp number to join the pilot
+                  Support the pilot of our church app, coming to the Play Store
                 </span>
               </span>
               <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
@@ -84,10 +84,12 @@ export default function PilotPage() {
               <div className="relative text-[11px] uppercase tracking-[0.16em] text-gold-400 font-semibold">New church app</div>
               <h2 className="relative mt-1 text-2xl sm:text-3xl font-bold tracking-tight">Meet Haven</h2>
               <p className="relative mt-3 text-white/80 leading-relaxed">
-                Haven is our church&apos;s new app and system: one place to follow
-                church news, stay close to your groups, and keep up with services
-                and sermons. Before it opens to everyone, we are looking for young
-                people to try it first and tell us what to improve.
+                Haven is our church&apos;s own app and system, built for PCEA:
+                one place to follow church news, stay close to your groups, and
+                keep up with services and sermons. Haven is coming to the Google
+                Play Store. Before it opens to everyone, we are inviting young
+                people to support the pilot: try it first and tell us what to
+                improve.
               </p>
               <ul className="relative mt-5 grid sm:grid-cols-3 gap-2.5 text-sm">
                 <Point icon={<Megaphone className="size-4" />} text="Church news and announcements" />
@@ -104,7 +106,7 @@ export default function PilotPage() {
                 <h3 className="text-lg sm:text-xl font-bold text-navy-900">Join the Haven pilot</h3>
               </div>
               <p className="mt-2 text-sm text-navy-600">
-                We will message you on WhatsApp when the pilot starts.
+                Leave your name and WhatsApp number. We will message you on WhatsApp with how to get Haven from the Play Store when the pilot starts.
               </p>
               <p className="mt-3 flex items-start gap-2 rounded-lg bg-primary/5 border border-primary/10 p-3 text-xs sm:text-sm text-navy-700">
                 <ShieldCheck className="size-4 text-primary shrink-0 mt-0.5" />

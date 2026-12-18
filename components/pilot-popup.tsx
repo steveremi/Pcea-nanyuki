@@ -55,10 +55,10 @@ export function PilotPopup() {
         </div>
         <div className="p-5">
           <p className="text-sm text-navy-700 leading-relaxed">
-            Our church is building <strong>Haven</strong>, a new church app and
-            system. We are looking for young people to try it first and tell us
-            what to improve. Leave your name and WhatsApp number and we will
-            reach out when the pilot starts.
+            <strong>Haven</strong> is our church&apos;s own app and system, coming
+            to the Google Play Store. We are inviting young people to support the
+            pilot: try it first and tell us what to improve. Leave your name and
+            WhatsApp number and we will reach out when the pilot starts.
           </p>
           <p className="mt-2 text-xs text-navy-500">
             Separate from the survey: the survey stays anonymous.
