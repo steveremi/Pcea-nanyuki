@@ -8,12 +8,6 @@ export function SiteHeader() {
         <SecretLogoLink variant="light" />
         <nav className="flex items-center gap-1">
           <Link
-            href="/register"
-            className="px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-white/75 hover:text-white transition rounded-lg hover:bg-white/10"
-          >
-            Register
-          </Link>
-          <Link
             href="/survey"
             className="px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-white/75 hover:text-white transition rounded-lg hover:bg-white/10"
           >

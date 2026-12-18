@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   ClipboardList,
-  UserPlus,
   CheckCircle2,
   MapPin,
   HeartHandshake,
@@ -36,25 +35,18 @@ export default async function HomePage() {
               </h1>
               <p className="mt-5 text-base sm:text-lg text-navy-600 max-w-xl leading-relaxed">
                 A community of young people growing in faith, serving in
-                ministry, and walking together. Register to join us, or take the
-                survey to help shape our programmes.
+                ministry, and walking together. Take our short survey and help
+                shape our programmes.
               </p>
 
               <div className="mt-8 flex flex-col sm:flex-row gap-3">
                 <Link
-                  href="/register"
-                  className="group inline-flex items-center justify-center gap-2 rounded-lg bg-primary text-white px-4 h-10 text-sm font-semibold shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_10px_26px_-12px_rgba(48,32,144,0.55)] hover:bg-primary-hover transition"
-                >
-                  <UserPlus className="size-4" />
-                  Register now
-                  <ArrowRight className="size-4 group-hover:translate-x-1 transition" />
-                </Link>
-                <Link
                   href="/survey"
-                  className="group inline-flex items-center justify-center gap-2 rounded-lg border border-primary/20 bg-white/80 text-navy-900 px-4 h-10 text-sm font-semibold hover:bg-white transition"
+                  className="group inline-flex items-center justify-center gap-2 rounded-lg bg-primary text-white px-5 h-10 text-sm font-semibold shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_10px_26px_-12px_rgba(48,32,144,0.55)] hover:bg-primary-hover transition"
                 >
-                  <ClipboardList className="size-4 text-primary" />
+                  <ClipboardList className="size-4" />
                   Take the survey
+                  <ArrowRight className="size-4 group-hover:translate-x-1 transition" />
                 </Link>
               </div>
 
@@ -77,9 +69,6 @@ export default async function HomePage() {
                 <div className="text-[11px] uppercase tracking-[0.16em] text-gold-700 font-semibold">Serve with us</div>
                 <h2 className="font-display text-2xl sm:text-3xl font-semibold text-navy-900 mt-1">Our ministries</h2>
               </div>
-              <Link href="/register" className="hidden sm:inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
-                Pick yours <ArrowRight className="size-4" />
-              </Link>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
               {ministries.map((m) => (
