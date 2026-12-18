@@ -96,14 +96,7 @@ export default async function HomePage() {
 
         {/* TWO PATHS */}
         <section className="mx-auto max-w-6xl px-4 sm:px-6 pb-12 sm:pb-14">
-          <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
-            <PathCard
-              href="/register"
-              eyebrow="For ages 13–35"
-              title="Registration"
-              steps={["Your name, age group and district", "Pick up to 3 ministries", "Submit and you are in"]}
-              cta="Open registration"
-            />
+          <div className="grid gap-4 sm:gap-6 max-w-3xl">
             <PathCard
               href="/survey"
               eyebrow="Open to all members"
