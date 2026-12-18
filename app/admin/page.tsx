@@ -99,15 +99,15 @@ export default async function AdminDashboardPage() {
         </div>
       </div>
 
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
         <Tile label="Registered" value={String(d.reg_count)} icon={Users} accent="navy" />
         <Tile label="Confirmed" value={formatKES(d.total_amount)} icon={TrendingUp} accent="gold" />
         <Tile label="Pending" value={formatKES(d.pending_amount)} icon={Clock} accent="navy" />
         <Tile label="Surveys" value={String(d.survey_count)} icon={ClipboardList} accent="gold" />
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-2.5">
-        <Panel className="lg:col-span-8" title="Registrations" subtitle="Last 14 days">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-2.5 sm:gap-3">
+        <Panel className="md:col-span-2 lg:col-span-8" title="Registrations" subtitle="Last 14 days">
           <div className="h-[160px]">
             <RegistrationsTrend data={trendData} />
           </div>
@@ -151,12 +151,12 @@ export default async function AdminDashboardPage() {
               <div className="flex-1 min-w-0">
                 <MinistryPie data={ministryData} />
               </div>
-              <div className="flex flex-col gap-1 w-[110px]">
+              <div className="flex flex-col gap-1 w-[120px] shrink-0">
                 {ministryData.slice(0, 5).map((m, i) => (
                   <div key={m.name} className="flex items-center gap-1.5 text-[10px]">
                     <span
                       className="size-2 rounded-sm shrink-0"
-                      style={{ backgroundColor: ["#0f2a47", "#c9a961", "#547ba6", "#c45a3f", "#a88639"][i] }}
+                      style={{ backgroundColor: ["#302090", "#F0C400", "#0B5394", "#8FA6FF", "#9A7C00"][i] }}
                     />
                     <span className="flex-1 text-slate-600 truncate">{m.name}</span>
                     <span className="text-slate-500 tabular-nums font-medium">{m.count}</span>
@@ -172,7 +172,7 @@ export default async function AdminDashboardPage() {
           title="Recent registrations"
           subtitle="Latest"
           right={
-            <Link href="/admin/registrations" className="text-[11px] font-medium text-navy-600 hover:text-navy-900 inline-flex items-center gap-1">
+            <Link href="/admin/registrations" className="text-[11px] font-semibold text-primary hover:underline inline-flex items-center gap-1">
               All <ArrowUpRight className="size-3" />
             </Link>
           }
@@ -187,7 +187,7 @@ export default async function AdminDashboardPage() {
                   href={`/admin/registrations/${r.id}`}
                   className="flex items-center gap-2 py-1 px-1 rounded hover:bg-slate-50 transition"
                 >
-                  <div className="size-7 rounded-full bg-navy-50 text-navy-900 grid place-items-center font-semibold text-[10px] shrink-0">
+                  <div className="size-7 rounded-full bg-primary/10 text-primary grid place-items-center font-semibold text-[10px] shrink-0">
                     {r.full_name.split(" ").map((s) => s[0]).slice(0, 2).join("")}
                   </div>
                   <div className="flex-1 min-w-0">
@@ -219,7 +219,7 @@ function Panel({ title, subtitle, right, className, children }: {
   title: string; subtitle?: string; right?: React.ReactNode; className?: string; children: React.ReactNode;
 }) {
   return (
-    <div className={`bg-white rounded-lg border border-slate-200 p-3.5 ${className ?? ""}`}>
+    <div className={`card-soft !rounded-xl p-3.5 sm:p-4 ${className ?? ""}`}>
       <div className="flex items-start justify-between gap-2 mb-2">
         <div className="min-w-0">
           <h3 className="text-[13px] font-semibold text-navy-900 leading-tight">{title}</h3>
@@ -236,15 +236,15 @@ function Tile({ label, value, icon: Icon, accent }: {
   label: string; value: string; icon: React.ComponentType<{ className?: string }>; accent: "navy" | "gold";
 }) {
   return (
-    <div className="bg-white rounded-lg border border-slate-200 p-3 flex items-center gap-2.5">
+    <div className="card-soft !rounded-xl p-3 sm:p-4 flex items-center gap-3">
       <div className={accent === "navy"
-        ? "size-8 rounded-md bg-navy-50 text-navy-700 grid place-items-center shrink-0"
-        : "size-8 rounded-md bg-gold-100 text-gold-700 grid place-items-center shrink-0"}>
-        <Icon className="size-3.5" />
+        ? "size-9 rounded-lg bg-primary/10 text-primary grid place-items-center shrink-0"
+        : "size-9 rounded-lg bg-gold-200 text-gold-800 grid place-items-center shrink-0"}>
+        <Icon className="size-4" />
       </div>
       <div className="flex-1 min-w-0">
         <div className="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">{label}</div>
-        <div className="font-display text-[17px] font-semibold text-navy-900 leading-tight mt-0.5 truncate">{value}</div>
+        <div className="text-base sm:text-lg font-bold text-navy-900 leading-tight mt-0.5 truncate">{value}</div>
       </div>
     </div>
   );

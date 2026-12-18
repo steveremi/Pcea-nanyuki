@@ -102,7 +102,7 @@ export default async function PaymentsPage({
               key={p.v}
               href={`/admin/payments?status=${p.v}`}
               className={`px-3 h-8 rounded-full text-xs font-medium border flex items-center transition ${
-                active ? "bg-navy-900 text-cream-50 border-navy-900" : "bg-white text-navy-700 border-slate-200 hover:border-navy-300"
+                active ? "bg-primary text-white border-primary" : "bg-white text-navy-700 border-slate-200 hover:border-navy-300"
               }`}
             >
               {p.label}
@@ -111,12 +111,41 @@ export default async function PaymentsPage({
         })}
       </div>
 
-      <div className="bg-white rounded-lg border border-slate-200 overflow-hidden">
+      <div className="card-soft !rounded-xl overflow-hidden">
         {list.length === 0 ? (
           <div className="py-16 text-center text-sm text-slate-400">
             No {filter !== "all" ? filter : ""} payments.
           </div>
         ) : (
+          <>
+          <ul className="md:hidden divide-y divide-slate-100">
+            {list.map((r) => {
+              const StIcon = STATUS_ICONS[r.payment_status];
+              return (
+                <li key={r.id} className="p-4 space-y-2.5">
+                  <div className="flex items-start justify-between gap-3">
+                    <Link href={`/admin/registrations/${r.id}`} className="font-semibold text-navy-900 leading-tight">
+                      {r.full_name}
+                    </Link>
+                    <span className="font-semibold text-navy-900 tabular-nums shrink-0">{formatKES(Number(r.amount))}</span>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-navy-600">
+                    <span className="tabular-nums">{r.contact}</span>
+                    <span className="font-mono">{r.mpesa_code ?? "No code"}</span>
+                    <span className="text-slate-500">{formatDateShort(r.created_at)}</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className={`inline-flex items-center gap-1 px-2 h-6 rounded-full text-[10px] font-medium border ${STATUS_CLASSES[r.payment_status]}`}>
+                      <StIcon className="size-3" />
+                      {PAYMENT_STATUS_LABELS[r.payment_status]}
+                    </span>
+                    <PaymentStatusButtons id={r.id} current={r.payment_status} />
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+          <div className="hidden md:block overflow-x-auto">
           <table className="w-full text-sm">
             <thead className="bg-navy-50/40 border-b border-slate-200">
               <tr className="text-left text-[10px] uppercase tracking-wider text-navy-600">
@@ -158,6 +187,8 @@ export default async function PaymentsPage({
               })}
             </tbody>
           </table>
+          </div>
+          </>
         )}
       </div>
     </div>

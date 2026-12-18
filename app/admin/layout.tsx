@@ -37,12 +37,12 @@ export default async function AdminLayout({
   }
 
   return (
-    <div className="min-h-dvh bg-slate-50">
+    <div className="min-h-dvh bg-cream-50">
       <div className="flex">
         <AdminSidebar profile={profile as AdminProfile} />
         <div className="flex-1 min-w-0 flex flex-col min-h-dvh">
           <AdminTopBar profile={profile as AdminProfile} />
-          <main className="flex-1 px-4 sm:px-6 py-3 sm:py-4 pb-24 lg:pb-4">
+          <main className="flex-1 px-3 sm:px-6 py-3 sm:py-5 pb-28 lg:pb-6">
             {children}
           </main>
           <AdminFooter />
@@ -55,7 +55,7 @@ export default async function AdminLayout({
 
 function AdminFooter() {
   return (
-    <footer className="hidden lg:flex items-center justify-between border-t border-slate-200 bg-white px-7 h-9 text-[10px] text-slate-500">
+    <footer className="hidden lg:flex items-center justify-between border-t border-primary/10 bg-white/60 px-6 h-9 text-[10px] text-navy-500">
       <span>
         © {new Date().getFullYear()} PCEA Nanyuki Town Church · Youth Fellowship
       </span>

@@ -16,9 +16,9 @@ import {
   ResponsiveContainer,
 } from "recharts";
 
-const NAVY = "#0f2a47";
-const GOLD = "#c9a961";
-const PIE_COLORS = [NAVY, GOLD, "#547ba6", "#c45a3f", "#a88639", "#1a385d"];
+const NAVY = "#302090";
+const GOLD = "#F0C400";
+const PIE_COLORS = [NAVY, GOLD, "#0B5394", "#8FA6FF", "#9A7C00", "#0F2340"];
 
 type DayPoint = { day: string; count: number };
 type AgePoint = { name: string; count: number };
@@ -26,7 +26,7 @@ type MinistryPoint = { name: string; count: number };
 
 const TOOLTIP_STYLE = {
   backgroundColor: "white",
-  border: "1px solid #e9e1d0",
+  border: "1px solid rgba(48,32,144,0.10)",
   borderRadius: "8px",
   fontSize: "11px",
   boxShadow: "0 6px 20px -8px rgba(15,42,71,0.18)",
@@ -44,9 +44,9 @@ export function RegistrationsTrend({ data }: { data: DayPoint[] }) {
             <stop offset="100%" stopColor={NAVY} stopOpacity={0} />
           </linearGradient>
         </defs>
-        <CartesianGrid strokeDasharray="3 3" stroke="#e9e1d0" vertical={false} />
-        <XAxis dataKey="day" tick={{ fill: "#547ba6", fontSize: 10 }} axisLine={false} tickLine={false} interval="preserveStartEnd" />
-        <YAxis tick={{ fill: "#547ba6", fontSize: 10 }} axisLine={false} tickLine={false} allowDecimals={false} width={20} />
+        <CartesianGrid strokeDasharray="3 3" stroke="rgba(48,32,144,0.10)" vertical={false} />
+        <XAxis dataKey="day" tick={{ fill: "#5A6187", fontSize: 10 }} axisLine={false} tickLine={false} interval="preserveStartEnd" />
+        <YAxis tick={{ fill: "#5A6187", fontSize: 10 }} axisLine={false} tickLine={false} allowDecimals={false} width={20} />
         <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={{ color: NAVY, fontWeight: 600 }} />
         <Area type="monotone" dataKey="count" stroke={NAVY} strokeWidth={2} fill="url(#navyGrad)" />
       </AreaChart>
@@ -59,9 +59,9 @@ export function AgeDistribution({ data }: { data: AgePoint[] }) {
   return (
     <ResponsiveContainer width="100%" height="100%">
       <BarChart data={data} margin={{ top: 4, right: 4, left: -20, bottom: 0 }}>
-        <CartesianGrid strokeDasharray="3 3" stroke="#e9e1d0" vertical={false} />
-        <XAxis dataKey="name" tick={{ fill: "#547ba6", fontSize: 10 }} axisLine={false} tickLine={false} />
-        <YAxis tick={{ fill: "#547ba6", fontSize: 10 }} axisLine={false} tickLine={false} allowDecimals={false} width={20} />
+        <CartesianGrid strokeDasharray="3 3" stroke="rgba(48,32,144,0.10)" vertical={false} />
+        <XAxis dataKey="name" tick={{ fill: "#5A6187", fontSize: 10 }} axisLine={false} tickLine={false} />
+        <YAxis tick={{ fill: "#5A6187", fontSize: 10 }} axisLine={false} tickLine={false} allowDecimals={false} width={20} />
         <Tooltip cursor={{ fill: "rgba(15,42,71,0.04)" }} contentStyle={TOOLTIP_STYLE} labelStyle={{ color: NAVY, fontWeight: 600 }} />
         <Bar dataKey="count" fill={GOLD} radius={[4, 4, 0, 0]} />
       </BarChart>

@@ -111,7 +111,7 @@ export default async function RegistrationsListPage({
               </button>
               <Link
                 href="/admin/registrations"
-                className="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-full text-sm font-medium text-navy-700 hover:bg-navy-900/5 transition"
+                className="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-lg text-sm font-medium text-navy-700 hover:bg-navy-900/5 transition"
               >
                 Clear
               </Link>
@@ -123,7 +123,32 @@ export default async function RegistrationsListPage({
       {/* Table */}
       <Card>
         <CardBody className="!p-0 overflow-hidden">
-          <div className="overflow-x-auto">
+          <ul className="md:hidden divide-y divide-cream-200">
+            {list.length ? (
+              list.map((r) => (
+                <li key={r.id}>
+                  <Link href={`/admin/registrations/${r.id}`} className="block p-4 active:bg-cream-50">
+                    <div className="flex items-start justify-between gap-3">
+                      <span className="font-semibold text-navy-900 leading-tight">{r.full_name}</span>
+                      <span className="font-semibold text-navy-900 tabular-nums shrink-0">{formatKES(Number(r.amount))}</span>
+                    </div>
+                    <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-navy-600">
+                      <span>{r.age_group}</span>
+                      <span>{r.district}</span>
+                      <span className="tabular-nums">{maskPhone(r.contact)}</span>
+                    </div>
+                    <div className="mt-2 flex items-center justify-between gap-2">
+                      <Badge variant={r.membership_status === "Full Member" ? "green" : "muted"}>{r.membership_status}</Badge>
+                      <span className="text-[11px] text-navy-500">{formatDateShort(r.created_at)}</span>
+                    </div>
+                  </Link>
+                </li>
+              ))
+            ) : (
+              <li className="px-4 py-14 text-center text-navy-500">No registrations found.</li>
+            )}
+          </ul>
+          <div className="hidden md:block overflow-x-auto">
             <table className="w-full text-sm">
               <thead className="bg-cream-100/80 border-b border-cream-200">
                 <tr className="text-left text-xs uppercase tracking-wider text-navy-600">
