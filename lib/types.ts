@@ -45,6 +45,7 @@ export type Registration = {
   district: string;
   contact: string;
   ministries: string[];
+  ministry_other?: string | null;
   membership_status: string;
   amount: number;
   notes: string | null;

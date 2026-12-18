@@ -25,6 +25,7 @@ export async function GET() {
     { key: "district", label: "District" },
     { key: "contact", label: "Contact" },
     { key: "ministries", label: "Ministries" },
+    { key: "ministry_other", label: "Other ministry" },
     { key: "membership_status", label: "Membership status" },
     { key: "amount", label: "Amount (KES)" },
     { key: "notes", label: "Notes" },

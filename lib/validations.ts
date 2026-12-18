@@ -31,6 +31,7 @@ export const registrationSchema = z.object({
     .optional()
     .or(z.literal("")),
   notes: z.string().trim().max(500).optional().or(z.literal("")),
+  ministry_other: z.string().trim().max(100, "Keep it short (100 letters max)").optional().or(z.literal("")),
 });
 export type RegistrationInput = z.infer<typeof registrationSchema>;
 

@@ -84,7 +84,7 @@ export default async function RegistrationDetailPage({
                   <div className="flex flex-wrap gap-1.5">
                     {reg.ministries.map((m) => (
                       <Badge key={m} variant="navy">
-                        {m}
+                        {m === "Other" && reg.ministry_other ? `Other: ${reg.ministry_other}` : m}
                       </Badge>
                     ))}
                   </div>

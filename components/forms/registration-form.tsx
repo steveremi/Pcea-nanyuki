@@ -46,6 +46,7 @@ export function RegistrationForm({ lookups, settings }: Props) {
       amount: 0,
       mpesa_code: "",
       notes: "",
+      ministry_other: "",
     },
   });
 
@@ -77,6 +78,14 @@ export function RegistrationForm({ lookups, settings }: Props) {
     setSubmitting(true);
     const supabase = createClient();
 
+    const hasOther = values.ministries.includes("Other");
+    const otherText = (values.ministry_other || "").trim();
+    if (hasOther && otherText.length < 2) {
+      toast.error("Please type the other ministry you would like to serve in");
+      setSubmitting(false);
+      return;
+    }
+
     if (values.amount > 0 && !values.mpesa_code) {
       toast.error("Please enter the M-Pesa confirmation code");
       setSubmitting(false);
@@ -93,6 +102,7 @@ export function RegistrationForm({ lookups, settings }: Props) {
       amount: values.amount,
       mpesa_code: values.mpesa_code || null,
       notes: values.notes || null,
+      ministry_other: hasOther ? otherText : null,
       payment_status: values.amount > 0 ? "pending" : "waived",
     });
 
@@ -195,6 +205,16 @@ export function RegistrationForm({ lookups, settings }: Props) {
             );
           })}
         </div>
+        {ministries.includes("Other") && (
+          <div className="mt-3">
+            <Input
+              {...register("ministry_other")}
+              placeholder="Type the other ministry, e.g. Ushering, Media, Choir"
+              maxLength={100}
+              autoFocus
+            />
+          </div>
+        )}
       </Field>
 
       <Field error={errors.membership_status?.message}>

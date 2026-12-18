@@ -19,7 +19,7 @@ export const revalidate = 300;
 
 export default async function HomePage() {
   const lookups = await fetchLookups().catch(() => null);
-  const ministries = lookups?.ministries.filter((m) => m.is_active) ?? [];
+  const ministries = lookups?.ministries.filter((m) => m.is_active && m.name !== "Other") ?? [];
   const districts = lookups?.districts.filter((d) => d.is_active) ?? [];
 
   return (
